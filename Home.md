@@ -26,7 +26,7 @@ https://github.com/IBM/text-summarization-and-visualization-using-watson-studio
 
 # Video
 
-  N/A
+https://youtu.be/m98Jjpqi45I
 
 # Overview
 
